@@ -1,0 +1,12 @@
+PASS — 48 produtos e 10 categorias
+PASS — Layout 414 × 896 sem rolagem horizontal
+PASS — Seleção, quantidade e gravação em armazenamento simulado
+PASS — Busca sem acentos e quantidade decimal
+PASS — Filtro de selecionados
+PASS — Cadastro e edição
+PASS — Exclusão e restauração JSON
+PASS — Geração de mensagem e registro de tentativa de envio (sem abrir WhatsApp)
+PASS — Histórico e nova lista
+PASS — Sem erros JavaScript durante testes DOM
+
+Chromium: DOM carregado diretamente, localStorage simulado. Navegação HTTP/HTTPS bloqueada pelo ambiente. Não validados: persistência real após fechar, service worker/offline, envio real, Safari/iPhone físico e download de backup.
